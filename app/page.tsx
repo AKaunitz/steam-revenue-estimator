@@ -67,7 +67,17 @@ export default function Home() {
         <a className="brand" href="#top" aria-label="Steam Revenue Estimator home">
           <span className="brandMark" aria-hidden="true">S/R</span><span>Steam Revenue Estimator</span>
         </a>
-        <a className="methodLink" href="#methodology">Methodology <span>↘</span></a>
+        <nav className="topActions" aria-label="Page actions">
+          <a className="methodLink" href="#methodology">Methodology <span>↘</span></a>
+          <a
+            className="supportButton"
+            href="https://www.patreon.com/c/KineticFox"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Support the author <span>↗</span>
+          </a>
+        </nav>
       </header>
 
       <section className="hero" id="top">
